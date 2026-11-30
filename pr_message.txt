@@ -1,0 +1,46 @@
+## 🤖 Automated Weekly Database Update: Long-Read Sequencing Tools
+
+### 📊 Summary
+This PR contains the results from this week's automated search for long-read sequencing tools. A total of **25 tools** were successfully processed and validated with **no conflicts**, making them ready for immediate merge.
+
+---
+
+### ✅ Tools Ready to Merge (25)
+
+The following entries passed automated validation checks:
+
+| # | Tool Name | # | Tool Name |
+|---|---|---|---|
+| 1 | High-resolution | 14 | Leveraging |
+| 2 | PacBio | 15 | Epitranscriptomic |
+| 3 | Fast | 16 | vartracker |
+| 4 | Long-read | 17 | SAP30BP |
+| 5 | Chromosome-scale | 18 | In |
+| 6 | ONTOLOGY™ | 19 | The |
+| 7 | Cross-cohort | 20 | Sustainable |
+| 8 | Genomics | 21 | EvoSeq |
+| 9 | Expanding | 22 | Experimentally |
+| 10 | Long-Read | 23 | Interaction-Rich |
+| 11 | A | 24 | D-Xylose |
+| 12 | Long-read | 25 | Genomic |
+| 13 | mRNAspect | | |
+
+---
+
+### ⚠️ Conflict Resolution Status
+
+**Conflicts detected this run:** `0`
+
+#### Why items are placed in the CONFLICTS list:
+When entries are flagged for manual review, it is typically due to one of the following automated checks:
+- **Duplicate Detection:** A tool with the same name, repository URL, or DOI already exists in the database.
+- **Language Mismatch:** The primary programming language stated in the publication does not match the GitHub repository metadata.
+- **Missing Required Fields:** Mandatory metadata fields (e.g., license, repository link, description, or publication date) could not be automatically extracted.
+
+---
+
+### 🛠️ Instructions for Maintainers
+
+1. **Review Diff:** Check the added JSON files to ensure naming conventions and metadata meet quality standards.
+2. **Filter Noise (If Needed):** Verify entries extracted from paper titles (e.g., single-word headers or general terms) before approving.
+3. **Approve & Merge:** If all entries look good, click **Approve** and **Merge Pull Request**.
