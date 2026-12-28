@@ -1,0 +1,39 @@
+## Automated Weekly Tool Search Results
+
+This automated pull request updates the long-read sequencing tools database with the latest search results.
+
+### 🟢 Ready to Merge (17 Tools)
+The following tools passed all validation checks and have no conflicts:
+* Unraveling
+* Coffee
+* Chromosome-level
+* The
+* Combinatorial
+* DeCoBase
+* Pangenome-based
+* Reference
+* Translating
+* Aptamer-functionalized
+* The
+* 2026
+* AlphaGenome-guided
+* Substrate-independent
+* The
+* High
+* A
+
+---
+
+### 🔴 Conflicts Requiring Manual Review (1 Tool)
+The following tool was flagged and moved to the conflict list for maintainer inspection:
+
+* **ModkitOpt**
+  * **Reason:** Flagged as a duplicate (`Duplicated: TRUE`). Please verify if this entry already exists in the main database or represents an updated record.
+
+---
+
+### 📋 Instructions for Maintainers
+
+1. **Review Conflicts:** Check `ModkitOpt` to determine if it is a true duplicate or if existing database fields should be updated.
+2. **Verify Entries:** (Optional) Inspect the parsed names in the "Ready to Merge" list to ensure extracted tool titles match standard naming conventions.
+3. **Merge:** Once conflicts are resolved or marked for omission, approve and merge this PR into the main branch.
